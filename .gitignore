@@ -9,6 +9,7 @@
 !/indoor_planner/
 !/outdoor_planner/
 !/Test ladder/
+!/docs/
 
 __pycache__/
 *.pyc

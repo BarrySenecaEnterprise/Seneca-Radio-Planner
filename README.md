@@ -14,9 +14,25 @@ drawing or site, asks about materials and power, runs the planner, checks every 
 > margin and are watermarked "UNCALIBRATED DESIGN ESTIMATE". See [LIMITATIONS.md](LIMITATIONS.md) before
 > relying on any result.
 
-| Outdoor: RSRP around a three-sector mast | Indoor: signal on an office floor |
+![Predicted 4G/5G signal draped over 3D LIDAR of a suburb](docs/images/coverage_3d.png)
+
+### Outdoor: from LIDAR to coverage
+
+| Every house and tree, from open LIDAR | Signal shadows behind houses and trees |
 |---|---|
-| ![Outdoor RSRP map](outdoor_planner/examples/out_n77/rsrp.png) | ![Indoor signal map](indoor_planner/examples/out_wifi/best_dbm.png) |
+| ![3D LIDAR of a suburban area with houses in white, trees in green and a mast in red](docs/images/lidar_3d.png) | ![Close-up of predicted signal at street level, shadowed behind houses and trees](docs/images/shadows_closeup.png) |
+
+### Indoor: from floor plan to coverage
+
+![An office floor plan drawing beside the same plan coloured by predicted Wi-Fi signal](docs/images/indoor_pdf_to_map.png)
+
+| Wi-Fi, walls by material | Private 5G small cells |
+|---|---|
+| ![3D cut-away office with walls coloured by material and Wi-Fi signal on the floor](docs/images/indoor_wifi_3d.png) | ![3D cut-away office with private 5G signal from two small cells](docs/images/indoor_5g_3d.png) |
+
+<sub>Outdoor images: an example 20 m mast (three panels, 1 W each, LTE 2.1 GHz) on Environment Agency 1 m LIDAR,
+which contains Environment Agency information © Environment Agency and database right (Open Government Licence v3.0).
+Indoor images: the planner's made-up test office. All are draft, uncalibrated predictions with the cautious margin included.</sub>
 
 ## What is in it
 
