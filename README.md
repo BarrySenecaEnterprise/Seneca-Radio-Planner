@@ -87,7 +87,7 @@ private 5G or Wi-Fi network, contact **Seneca Enterprise Ltd**:
 
 - Barry J Weaver
 - Website: [www.senecaenterprise.com](https://www.senecaenterprise.com)
-- LinkedIn: **[profile link to add]**
+- LinkedIn: [linkedin.com/in/barry-j-w-352aa05](https://www.linkedin.com/in/barry-j-w-352aa05)
 
 ## Licence
 
