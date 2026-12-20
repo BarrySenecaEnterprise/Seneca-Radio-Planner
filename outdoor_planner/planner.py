@@ -190,7 +190,7 @@ def margin_label(P):
     if cal and cal.get("sigma_db") is not None:
         return f"Calibrated ({cal.get('survey', 'survey')}): sigma {cal['sigma_db']} dB", False
     return (f"UNCALIBRATED DESIGN ESTIMATE - pessimistic margin 1.28 x 38.901 shadow-fading sigma "
-            f"(min {P['st'].sigma_floor_db:g} dB) applied for 90% confidence. Verify by survey."), True
+            f"(min {P['st'].sigma_floor_db:g} dB), aiming at 90% if errors are random. Verify by survey."), True
 
 
 # ---------------------------------------------------------------- run

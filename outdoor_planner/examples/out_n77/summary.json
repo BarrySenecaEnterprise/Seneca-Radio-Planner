@@ -1,8 +1,8 @@
 {
   "project": "Test estate - private 5G n77",
-  "generated": "2026-12-18T11:28:36",
+  "generated": "2026-12-20T21:45:45",
   "status": "DRAFT - uncalibrated",
-  "margin_note": "UNCALIBRATED DESIGN ESTIMATE - pessimistic margin 1.28 x 38.901 shadow-fading sigma (min 6 dB) applied for 90% confidence. Verify by survey.",
+  "margin_note": "UNCALIBRATED DESIGN ESTIMATE - pessimistic margin 1.28 x 38.901 shadow-fading sigma (min 6 dB), aiming at 90% if errors are random. Verify by survey.",
   "margin_db": {
     "min": 7.7,
     "p10": 7.7,
@@ -14,10 +14,13 @@
   "crs": "EPSG:27700",
   "ue_height_m": 1.5,
   "o2i_model": "low",
+  "ue_gain_dbi": 0.0,
   "ue_eirp_dbm": 23.0,
   "ul_prb": 10,
   "building_footprints": true,
   "warnings": [],
+  "interference_allowance_db": 3.0,
+  "lidar_missing_pct": 0.0,
   "sectors": [
     {
       "name": "M1-A",
@@ -92,10 +95,11 @@
       "eirp_dbm": 54.0
     }
   ],
-  "pct_area_dl_and_ul_ok": 91.0,
+  "pct_area_all_targets_ok": 64.0,
   "areas": {
     "all": {
       "area_m2": 695600.0,
+      "pct_not_predicted": 0.0,
       "rsrp": {
         "threshold": -105,
         "pct_at_or_above": 91.0,
@@ -106,11 +110,11 @@
       },
       "sinr": {
         "threshold": 0,
-        "pct_at_or_above": 70.1,
-        "min": -15.6,
-        "p10": -6.3,
-        "median": 6.7,
-        "p90": 17.1
+        "pct_at_or_above": 69.4,
+        "min": -18.5,
+        "p10": -6.4,
+        "median": 6.5,
+        "p90": 16.9
       },
       "ul_snr": {
         "threshold": 0,
@@ -121,20 +125,21 @@
         "p90": 41.5
       },
       "pct_area_by_path_state": {
-        "LOS": 85.9,
+        "LOS": 85.7,
         "LOS through trees": 3.8,
-        "NLOS building": 10.3,
+        "NLOS building": 10.5,
         "NLOS terrain": 0.0
       },
       "pct_area_served_by_cell": {
         "M1-A": 27.6,
-        "M1-B": 29.0,
+        "M1-B": 29.3,
         "M1-C": 29.0,
-        "R2-A": 14.4
+        "R2-A": 14.1
       }
     },
     "outdoor": {
       "area_m2": 671160.0,
+      "pct_not_predicted": 0.0,
       "rsrp": {
         "threshold": -105,
         "pct_at_or_above": 91.0,
@@ -145,11 +150,11 @@
       },
       "sinr": {
         "threshold": 0,
-        "pct_at_or_above": 69.6,
+        "pct_at_or_above": 68.9,
         "min": -12.4,
-        "p10": -6.4,
-        "median": 6.6,
-        "p90": 17.1
+        "p10": -6.5,
+        "median": 6.3,
+        "p90": 17.0
       },
       "ul_snr": {
         "threshold": 0,
@@ -160,20 +165,21 @@
         "p90": 41.5
       },
       "pct_area_by_path_state": {
-        "LOS": 85.6,
+        "LOS": 85.3,
         "LOS through trees": 3.9,
-        "NLOS building": 10.5,
+        "NLOS building": 10.8,
         "NLOS terrain": 0.0
       },
       "pct_area_served_by_cell": {
         "M1-A": 28.5,
-        "M1-B": 28.8,
+        "M1-B": 29.0,
         "M1-C": 27.9,
-        "R2-A": 14.9
+        "R2-A": 14.6
       }
     },
     "indoor": {
       "area_m2": 24440.0,
+      "pct_not_predicted": 0.0,
       "rsrp": {
         "threshold": -105,
         "pct_at_or_above": 92.3,
@@ -184,11 +190,11 @@
       },
       "sinr": {
         "threshold": 0,
-        "pct_at_or_above": 83.5,
-        "min": -15.6,
-        "p10": -1.8,
-        "median": 12.4,
-        "p90": 17.0
+        "pct_at_or_above": 83.3,
+        "min": -18.5,
+        "p10": -1.9,
+        "median": 12.0,
+        "p90": 16.4
       },
       "ul_snr": {
         "threshold": 0,
@@ -212,6 +218,23 @@
       }
     }
   },
+  "coverage_by_distance": [
+    {
+      "from_m": 0,
+      "to_m": 250,
+      "pct": 97.6
+    },
+    {
+      "from_m": 250,
+      "to_m": 500,
+      "pct": 86.5
+    },
+    {
+      "from_m": 500,
+      "to_m": 750,
+      "pct": 83.9
+    }
+  ],
   "files": [
     "out_n77\\rsrp_dbm.tif",
     "out_n77\\sinr_db.tif",
