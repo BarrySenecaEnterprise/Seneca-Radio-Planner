@@ -1,0 +1,17 @@
+{
+  "name": "Site - private 5G n77",
+  "dtm": "dtm.tif",
+  "dsm": "dsm.tif",
+  "buildings": "buildings.geojson",
+  "frequency_ghz": 3.9,
+  "resolution_m": 2,
+  "max_range_m": 2000,
+  "o2i_model": "low",
+  "thresholds": {"rsrp": -105, "sinr": 0, "ul_snr": 0},
+  "sites": [
+    {"name": "M1", "x": 400000, "y": 300000, "height_m": 20, "scenario": "UMa",
+     "sectors": [{"name": "M1-A", "tx_power_dbm": 30, "gain_dbi": 8, "hpbw_h_deg": "omni", "hpbw_v_deg": 10,
+                  "channel": "n77-3900", "tech": "nr", "bandwidth_mhz": 20}]}
+  ],
+  "output": "out"
+}

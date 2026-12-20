@@ -1,0 +1,15 @@
+# Only the planners and the test ladder are tracked. Site work, customer files, comparisons
+# and build output stay out of the repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/indoor_planner/
+!/outdoor_planner/
+!/Test ladder/
+
+__pycache__/
+*.pyc
+reviews/
+/Test ladder/scenes/
+/Test ladder/ladder_results.json

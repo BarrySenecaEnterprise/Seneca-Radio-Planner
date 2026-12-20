@@ -1,0 +1,79 @@
+{
+ "name": "Test estate - private 5G n77",
+ "dtm": "dtm.tif",
+ "dsm": "dsm.tif",
+ "buildings": "buildings.geojson",
+ "area": "site_boundary.geojson",
+ "frequency_ghz": 3.9,
+ "o2i_model": "low",
+ "thresholds": {
+  "rsrp": -105,
+  "sinr": 0,
+  "ul_snr": 0
+ },
+ "sites": [
+  {
+   "name": "M1",
+   "x": 451560.0,
+   "y": 207420.0,
+   "height_m": 25,
+   "scenario": "UMa",
+   "sectors": [
+    {
+     "name": "M1-A",
+     "azimuth_deg": 0,
+     "tilt_deg": 4,
+     "tx_power_dbm": 37,
+     "gain_dbi": 17,
+     "hpbw_h_deg": 65,
+     "hpbw_v_deg": 7,
+     "channel": "n77-3900",
+     "bandwidth_mhz": 100
+    },
+    {
+     "name": "M1-B",
+     "azimuth_deg": 120,
+     "tilt_deg": 4,
+     "tx_power_dbm": 37,
+     "gain_dbi": 17,
+     "hpbw_h_deg": 65,
+     "hpbw_v_deg": 7,
+     "channel": "n77-3900",
+     "bandwidth_mhz": 100
+    },
+    {
+     "name": "M1-C",
+     "azimuth_deg": 240,
+     "tilt_deg": 4,
+     "tx_power_dbm": 37,
+     "gain_dbi": 17,
+     "hpbw_h_deg": 65,
+     "hpbw_v_deg": 7,
+     "channel": "n77-3900",
+     "bandwidth_mhz": 100
+    }
+   ]
+  },
+  {
+   "name": "R2",
+   "x": 451440.0,
+   "y": 207572.0,
+   "height_m": 26,
+   "scenario": "UMa",
+   "sectors": [
+    {
+     "name": "R2-A",
+     "azimuth_deg": 300,
+     "tilt_deg": 6,
+     "tx_power_dbm": 37,
+     "gain_dbi": 17,
+     "hpbw_h_deg": 65,
+     "hpbw_v_deg": 7,
+     "channel": "n77-3900",
+     "bandwidth_mhz": 100
+    }
+   ]
+  }
+ ],
+ "output": "out_n77"
+}

@@ -1,0 +1,44 @@
+{
+ "type": "FeatureCollection",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:27700"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "site boundary"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       451060.0,
+       207060.0
+      ],
+      [
+       452000.0,
+       207060.0
+      ],
+      [
+       452000.0,
+       207800.0
+      ],
+      [
+       451060.0,
+       207800.0
+      ],
+      [
+       451060.0,
+       207060.0
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

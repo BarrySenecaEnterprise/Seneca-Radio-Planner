@@ -1,0 +1,30 @@
+{
+  "name": "Site - Level N - Wi-Fi 5 GHz",
+  "pdf": "plan.pdf",
+  "page": 0,
+  "scale": 100,
+  "frequency_ghz": 5.5,
+  "grid_m": 0.5,
+  "rx_height_m": 1.0,
+  "rx_gain_dbi": 0,
+  "diffraction": true,
+  "doors": "closed",
+  "ceiling_height_m": 2.4,
+  "mounting": {
+    "status": "assumed",
+    "confirmed_by": "",
+    "zones": [{"name": "Open plan ceiling", "polygon": [[5, 5], [20, 5], [20, 15], [5, 15]], "z": 2.3}],
+    "no_go": [{"name": "WCs", "polygon": [[15, 5], [20, 5], [20, 8], [15, 8]]}],
+    "notes": ""
+  },
+  "styles": {
+    "stroke=#000000 w=0.70": "cavity_external",
+    "stroke=#000000 w=0.35": "plasterboard_stud"
+  },
+  "thresholds": {"best_dbm": -67, "rsrp": -105},
+  "radios": [
+    {"name": "AP1", "x": 10, "y": 10, "eirp_dbm": 20, "channel": "36",
+     "tech": "wifi", "bandwidth_mhz": 20, "z": 2.3}
+  ],
+  "output": "output"
+}

@@ -1,0 +1,227 @@
+{
+  "project": "Test estate - private 5G n77",
+  "generated": "2026-12-18T11:28:36",
+  "status": "DRAFT - uncalibrated",
+  "margin_note": "UNCALIBRATED DESIGN ESTIMATE - pessimistic margin 1.28 x 38.901 shadow-fading sigma (min 6 dB) applied for 90% confidence. Verify by survey.",
+  "margin_db": {
+    "min": 7.7,
+    "p10": 7.7,
+    "median": 7.7,
+    "p90": 7.7
+  },
+  "frequency_ghz": 3.9,
+  "resolution_m": 2.0,
+  "crs": "EPSG:27700",
+  "ue_height_m": 1.5,
+  "o2i_model": "low",
+  "ue_eirp_dbm": 23.0,
+  "ul_prb": 10,
+  "building_footprints": true,
+  "warnings": [],
+  "sectors": [
+    {
+      "name": "M1-A",
+      "site": "M1",
+      "x": 451560.0,
+      "y": 207420.0,
+      "height_m": 25.0,
+      "scenario": "UMa",
+      "azimuth_deg": 0,
+      "tilt_deg": 4,
+      "tx_power_dbm": 37,
+      "gain_dbi": 17,
+      "hpbw_h_deg": 65,
+      "hpbw_v_deg": 7,
+      "channel": "n77-3900",
+      "bandwidth_mhz": 100,
+      "cell": null,
+      "eirp_dbm": 54.0
+    },
+    {
+      "name": "M1-B",
+      "site": "M1",
+      "x": 451560.0,
+      "y": 207420.0,
+      "height_m": 25.0,
+      "scenario": "UMa",
+      "azimuth_deg": 120,
+      "tilt_deg": 4,
+      "tx_power_dbm": 37,
+      "gain_dbi": 17,
+      "hpbw_h_deg": 65,
+      "hpbw_v_deg": 7,
+      "channel": "n77-3900",
+      "bandwidth_mhz": 100,
+      "cell": null,
+      "eirp_dbm": 54.0
+    },
+    {
+      "name": "M1-C",
+      "site": "M1",
+      "x": 451560.0,
+      "y": 207420.0,
+      "height_m": 25.0,
+      "scenario": "UMa",
+      "azimuth_deg": 240,
+      "tilt_deg": 4,
+      "tx_power_dbm": 37,
+      "gain_dbi": 17,
+      "hpbw_h_deg": 65,
+      "hpbw_v_deg": 7,
+      "channel": "n77-3900",
+      "bandwidth_mhz": 100,
+      "cell": null,
+      "eirp_dbm": 54.0
+    },
+    {
+      "name": "R2-A",
+      "site": "R2",
+      "x": 451440.0,
+      "y": 207572.0,
+      "height_m": 26.0,
+      "scenario": "UMa",
+      "azimuth_deg": 300,
+      "tilt_deg": 6,
+      "tx_power_dbm": 37,
+      "gain_dbi": 17,
+      "hpbw_h_deg": 65,
+      "hpbw_v_deg": 7,
+      "channel": "n77-3900",
+      "bandwidth_mhz": 100,
+      "cell": null,
+      "eirp_dbm": 54.0
+    }
+  ],
+  "pct_area_dl_and_ul_ok": 91.0,
+  "areas": {
+    "all": {
+      "area_m2": 695600.0,
+      "rsrp": {
+        "threshold": -105,
+        "pct_at_or_above": 91.0,
+        "min": -137.6,
+        "p10": -103.5,
+        "median": -88.7,
+        "p90": -83.1
+      },
+      "sinr": {
+        "threshold": 0,
+        "pct_at_or_above": 70.1,
+        "min": -15.6,
+        "p10": -6.3,
+        "median": 6.7,
+        "p90": 17.1
+      },
+      "ul_snr": {
+        "threshold": 0,
+        "pct_at_or_above": 99.9,
+        "min": -13.0,
+        "p10": 21.1,
+        "median": 35.9,
+        "p90": 41.5
+      },
+      "pct_area_by_path_state": {
+        "LOS": 85.9,
+        "LOS through trees": 3.8,
+        "NLOS building": 10.3,
+        "NLOS terrain": 0.0
+      },
+      "pct_area_served_by_cell": {
+        "M1-A": 27.6,
+        "M1-B": 29.0,
+        "M1-C": 29.0,
+        "R2-A": 14.4
+      }
+    },
+    "outdoor": {
+      "area_m2": 671160.0,
+      "rsrp": {
+        "threshold": -105,
+        "pct_at_or_above": 91.0,
+        "min": -121.6,
+        "p10": -103.5,
+        "median": -88.5,
+        "p90": -83.1
+      },
+      "sinr": {
+        "threshold": 0,
+        "pct_at_or_above": 69.6,
+        "min": -12.4,
+        "p10": -6.4,
+        "median": 6.6,
+        "p90": 17.1
+      },
+      "ul_snr": {
+        "threshold": 0,
+        "pct_at_or_above": 100.0,
+        "min": 3.0,
+        "p10": 21.1,
+        "median": 36.1,
+        "p90": 41.5
+      },
+      "pct_area_by_path_state": {
+        "LOS": 85.6,
+        "LOS through trees": 3.9,
+        "NLOS building": 10.5,
+        "NLOS terrain": 0.0
+      },
+      "pct_area_served_by_cell": {
+        "M1-A": 28.5,
+        "M1-B": 28.8,
+        "M1-C": 27.9,
+        "R2-A": 14.9
+      }
+    },
+    "indoor": {
+      "area_m2": 24440.0,
+      "rsrp": {
+        "threshold": -105,
+        "pct_at_or_above": 92.3,
+        "min": -137.6,
+        "p10": -103.3,
+        "median": -100.8,
+        "p90": -96.4
+      },
+      "sinr": {
+        "threshold": 0,
+        "pct_at_or_above": 83.5,
+        "min": -15.6,
+        "p10": -1.8,
+        "median": 12.4,
+        "p90": 17.0
+      },
+      "ul_snr": {
+        "threshold": 0,
+        "pct_at_or_above": 96.8,
+        "min": -13.0,
+        "p10": 21.3,
+        "median": 23.8,
+        "p90": 28.2
+      },
+      "pct_area_by_path_state": {
+        "LOS": 96.6,
+        "LOS through trees": 0.2,
+        "NLOS building": 3.2,
+        "NLOS terrain": 0.0
+      },
+      "pct_area_served_by_cell": {
+        "M1-A": 3.9,
+        "M1-B": 36.5,
+        "M1-C": 58.9,
+        "R2-A": 0.7
+      }
+    }
+  },
+  "files": [
+    "out_n77\\rsrp_dbm.tif",
+    "out_n77\\sinr_db.tif",
+    "out_n77\\ul_snr_db.tif",
+    "out_n77\\margin_db.tif",
+    "out_n77\\best_cell.tif",
+    "out_n77\\path_state.tif",
+    "out_n77\\rsrp.png",
+    "out_n77\\sinr.png",
+    "out_n77\\ul_snr.png",
+    "out_n77\\state.png"
+  ]
+}

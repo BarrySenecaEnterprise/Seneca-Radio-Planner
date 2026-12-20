@@ -1,0 +1,36 @@
+{
+ "doors": "open",
+ "name": "Test office - private 5G n77, single cell",
+ "pdf": "test_office.pdf",
+ "scale": 100,
+ "ceiling_height_m": 3.1,
+ "frequency_ghz": 3.9,
+ "grid_m": 0.2,
+ "path_loss_exponent": 2.0,
+ "styles": {
+  "stroke=#000000 w=0.70": "cavity_external",
+  "stroke=#000000 w=0.35": "plasterboard_stud",
+  "stroke=#000000 w=0.50": "blockwork_100",
+  "stroke=#404040 w=0.25 fill=#a0a0a0": "concrete_200",
+  "stroke=#00a0c0 w=0.25": "glazing_double",
+  "stroke=#0077cc w=0.50": "glass_partition",
+  "stroke=#cc0000 w=0.50": "metal"
+ },
+ "output": "out_n77_single",
+ "thresholds": {
+  "rsrp": -105
+ },
+ "radios": [
+  {
+   "name": "gNB1",
+   "x": 23,
+   "y": 18,
+   "eirp_dbm": 30,
+   "channel": "n77-3900",
+   "tech": "nr",
+   "bandwidth_mhz": 100,
+   "scs_khz": 30,
+   "z": 3.0
+  }
+ ]
+}

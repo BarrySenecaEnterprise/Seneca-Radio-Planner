@@ -1,0 +1,91 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     451560.0,
+     207420.0
+    ]
+   },
+   "properties": {
+    "sector": "M1-A",
+    "site": "M1",
+    "height_m": 25.0,
+    "azimuth_deg": 0,
+    "tilt_deg": 4,
+    "eirp_dbm": 54.0,
+    "channel": "n77-3900",
+    "cell": "M1-A"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     451560.0,
+     207420.0
+    ]
+   },
+   "properties": {
+    "sector": "M1-B",
+    "site": "M1",
+    "height_m": 25.0,
+    "azimuth_deg": 120,
+    "tilt_deg": 4,
+    "eirp_dbm": 54.0,
+    "channel": "n77-3900",
+    "cell": "M1-B"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     451560.0,
+     207420.0
+    ]
+   },
+   "properties": {
+    "sector": "M1-C",
+    "site": "M1",
+    "height_m": 25.0,
+    "azimuth_deg": 240,
+    "tilt_deg": 4,
+    "eirp_dbm": 54.0,
+    "channel": "n77-3900",
+    "cell": "M1-C"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     451440.0,
+     207572.0
+    ]
+   },
+   "properties": {
+    "sector": "R2-A",
+    "site": "R2",
+    "height_m": 26.0,
+    "azimuth_deg": 300,
+    "tilt_deg": 6,
+    "eirp_dbm": 54.0,
+    "channel": "n77-3900",
+    "cell": "R2-A"
+   }
+  }
+ ],
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "EPSG:27700"
+  }
+ }
+}

@@ -1,0 +1,188 @@
+{
+  "project": "Test office - Wi-Fi 5 GHz",
+  "generated": "2026-12-19T01:29:08",
+  "status": "DRAFT - uncalibrated",
+  "margin_db": 7.69,
+  "margin_note": "UNCALIBRATED DESIGN ESTIMATE - 7.7 dB pessimistic margin applied (90% confidence, assumed sigma 6.0 dB). Verify by survey.",
+  "frequency_ghz": 5.5,
+  "grid_m": 0.2,
+  "rx_height_m": 1.0,
+  "ceiling_height_m": 2.8,
+  "ceiling_height_assumed": false,
+  "path_loss_exponent": 2.0,
+  "scale_check": {
+    "doors": 0,
+    "ok": null,
+    "implied_scale": null,
+    "plausible_scales": []
+  },
+  "pdf": "test_office.pdf",
+  "page": 0,
+  "pdf_backend": "pymupdf",
+  "assessed_area_m2": 774.7,
+  "mounting": {
+    "status": "not agreed",
+    "confirmed_by": null,
+    "zones": [],
+    "no_go": [],
+    "problems": []
+  },
+  "walls": {
+    "blockwork_100": {
+      "count": 3,
+      "length_m": 10.7,
+      "loss_db_used": [
+        13.9,
+        13.9
+      ],
+      "loss_db_library_nominal": 13.9,
+      "drawn_thickness_mm": [
+        100
+      ]
+    },
+    "cavity_external": {
+      "count": 7,
+      "length_m": 96.8,
+      "loss_db_used": [
+        18.4,
+        18.4
+      ],
+      "loss_db_library_nominal": 18.4
+    },
+    "concrete_200": {
+      "count": 4,
+      "length_m": 16.9,
+      "loss_db_used": [
+        26.2,
+        26.2
+      ],
+      "loss_db_library_nominal": 26.2,
+      "drawn_thickness_mm": [
+        200
+      ]
+    },
+    "glass_partition": {
+      "count": 1,
+      "length_m": 5.0,
+      "loss_db_used": [
+        0.9,
+        0.9
+      ],
+      "loss_db_library_nominal": 0.9
+    },
+    "glazing_double": {
+      "count": 3,
+      "length_m": 18.0,
+      "loss_db_used": [
+        6.5,
+        6.5
+      ],
+      "loss_db_library_nominal": 6.5
+    },
+    "metal": {
+      "count": 1,
+      "length_m": 1.2,
+      "loss_db_used": [
+        30.0,
+        30.0
+      ],
+      "loss_db_library_nominal": 30.0
+    },
+    "plasterboard_stud": {
+      "count": 12,
+      "length_m": 44.1,
+      "loss_db_used": [
+        3.0,
+        3.0
+      ],
+      "loss_db_library_nominal": 3.0
+    }
+  },
+  "radios": [
+    {
+      "z": 2.7,
+      "name": "AP1",
+      "x": 8,
+      "y": 15,
+      "eirp_dbm": 20,
+      "channel": "36",
+      "tech": "wifi",
+      "bandwidth_mhz": 20
+    },
+    {
+      "z": 2.7,
+      "name": "AP2",
+      "x": 20,
+      "y": 15,
+      "eirp_dbm": 20,
+      "channel": "52",
+      "tech": "wifi",
+      "bandwidth_mhz": 20
+    },
+    {
+      "z": 2.7,
+      "name": "AP3",
+      "x": 32,
+      "y": 15,
+      "eirp_dbm": 20,
+      "channel": "100",
+      "tech": "wifi",
+      "bandwidth_mhz": 20
+    },
+    {
+      "z": 2.7,
+      "name": "AP4",
+      "x": 11.5,
+      "y": 6,
+      "eirp_dbm": 20,
+      "channel": "149",
+      "tech": "wifi",
+      "bandwidth_mhz": 20
+    },
+    {
+      "z": 2.7,
+      "name": "AP5",
+      "x": 26.5,
+      "y": 6,
+      "eirp_dbm": 20,
+      "channel": "36",
+      "tech": "wifi",
+      "bandwidth_mhz": 20
+    }
+  ],
+  "layers": {
+    "wifi": {
+      "metric": "best_dbm",
+      "threshold_dbm": -67,
+      "pct_area_at_or_above_threshold": 92.9,
+      "metric_dbm": {
+        "min": -80.4,
+        "p10": -59.0,
+        "median": -50.5,
+        "p90": -43.8
+      },
+      "sinr_db": {
+        "min": -0.3,
+        "p10": 25.8,
+        "median": 43.3
+      },
+      "pct_area_sinr": {
+        ">=0dB": 100.0,
+        ">=10dB": 93.8,
+        ">=20dB": 91.9
+      },
+      "pct_area_served_by_cell": {
+        "AP1": 22.2,
+        "AP2": 24.7,
+        "AP3": 29.1,
+        "AP4": 11.2,
+        "AP5": 12.8
+      }
+    }
+  },
+  "images": [
+    "out_wifi\\walls.png",
+    "out_wifi\\best_dbm.png",
+    "out_wifi\\sinr.png"
+  ]
+}

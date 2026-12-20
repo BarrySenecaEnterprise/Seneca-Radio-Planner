@@ -1,0 +1,75 @@
+{
+ "doors": "open",
+ "name": "Test office - Wi-Fi 5 GHz",
+ "pdf": "test_office.pdf",
+ "scale": 100,
+ "ceiling_height_m": 2.8,
+ "frequency_ghz": 5.5,
+ "grid_m": 0.2,
+ "path_loss_exponent": 2.0,
+ "styles": {
+  "stroke=#000000 w=0.70": "cavity_external",
+  "stroke=#000000 w=0.35": "plasterboard_stud",
+  "stroke=#000000 w=0.50": "blockwork_100",
+  "stroke=#404040 w=0.25 fill=#a0a0a0": "concrete_200",
+  "stroke=#00a0c0 w=0.25": "glazing_double",
+  "stroke=#0077cc w=0.50": "glass_partition",
+  "stroke=#cc0000 w=0.50": "metal"
+ },
+ "output": "out_wifi",
+ "thresholds": {
+  "best_dbm": -67
+ },
+ "radios": [
+  {
+   "name": "AP1",
+   "x": 8,
+   "y": 15,
+   "eirp_dbm": 20,
+   "channel": "36",
+   "tech": "wifi",
+   "bandwidth_mhz": 20,
+   "z": 2.7
+  },
+  {
+   "name": "AP2",
+   "x": 20,
+   "y": 15,
+   "eirp_dbm": 20,
+   "channel": "52",
+   "tech": "wifi",
+   "bandwidth_mhz": 20,
+   "z": 2.7
+  },
+  {
+   "name": "AP3",
+   "x": 32,
+   "y": 15,
+   "eirp_dbm": 20,
+   "channel": "100",
+   "tech": "wifi",
+   "bandwidth_mhz": 20,
+   "z": 2.7
+  },
+  {
+   "name": "AP4",
+   "x": 11.5,
+   "y": 6,
+   "eirp_dbm": 20,
+   "channel": "149",
+   "tech": "wifi",
+   "bandwidth_mhz": 20,
+   "z": 2.7
+  },
+  {
+   "name": "AP5",
+   "x": 26.5,
+   "y": 6,
+   "eirp_dbm": 20,
+   "channel": "36",
+   "tech": "wifi",
+   "bandwidth_mhz": 20,
+   "z": 2.7
+  }
+ ]
+}
