@@ -27,7 +27,6 @@ python build_skill.py --install  # also copies it to ~/.claude/skills/ for Claud
 
 Change the code here and the docs in `skill_src/`, then rebuild. Don't edit `dist/` by hand.
 
-## Licences
-- PyMuPDF is AGPL. It's optional: without it the planner uses pdfplumber (MIT).
-- Before offering the planner to others as a hosted service, remove PyMuPDF or buy Artifex's
-  commercial licence.
+## Licence
+The planner is AGPL-3.0-or-later (see `../LICENSE`). PyMuPDF, the optional faster PDF reader, is
+also AGPL, so the two fit together; without it the planner uses pdfplumber (MIT).

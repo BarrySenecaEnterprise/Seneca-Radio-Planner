@@ -1,6 +1,7 @@
 ---
 name: indoor-rf-planner
 description: Predicts indoor radio coverage for Wi-Fi, private 5G (NR) and LTE from a vector PDF floor plan. It maps the drawing's line styles to wall materials (ITU-R P.2040 physics), runs a multi-wall propagation model, and produces signal-strength, RSRP and SINR heatmaps, coverage statistics, radio position searches, survey calibration and a draft design report. Use it when someone wants an indoor RF/wireless coverage prediction, access point or small-cell placement, a heatmap, a wall-attenuation estimate, a plan of where equipment can be mounted or a predictive survey from a floor plan or CAD PDF. Single floor only; it is not for outdoor/terrain planning.
+license: AGPL-3.0-or-later. Complete terms in LICENSE
 ---
 
 # Indoor RF planner

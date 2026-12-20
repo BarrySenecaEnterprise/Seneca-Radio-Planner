@@ -4,6 +4,8 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/LICENSE
+!/LIMITATIONS.md
 !/indoor_planner/
 !/outdoor_planner/
 !/Test ladder/

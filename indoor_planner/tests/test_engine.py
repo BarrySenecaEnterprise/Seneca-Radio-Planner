@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
 """Checks of the planner against independent calculations and known-bad inputs.
 
 Run:  python tests/test_engine.py

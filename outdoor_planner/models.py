@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
 """Propagation building blocks for the outdoor planner.
 
 All formulas are from the cited standards; frequencies in GHz, distances in

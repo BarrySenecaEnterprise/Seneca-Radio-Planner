@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
 """The 14-step test ladder. The scenes and hand sums live in the planner's own tests
 (outdoor_planner/tests/test_ladder.py); this keeps the scenes here and saves the results.
 

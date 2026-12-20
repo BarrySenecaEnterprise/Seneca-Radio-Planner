@@ -54,8 +54,9 @@
   drive test settles it.
 - **Diffraction:** behind one building, or in open ground behind several, the loss is usually below 38.901 NLOS. That is physical for
   an isolated warehouse, but it has not been checked against measurements.
-- **First-return DSM** shows trees in leaf as solid canopy. Foliage loss assumes in-leaf
-  conditions, which is pessimistic in winter.
+- **Trees:** the first-return DSM is treated as solid canopy down to the ground, with in-leaf (Weissberger)
+  loss. Environment Agency LIDAR is mostly flown in winter, so deciduous canopy may show thinner or lower than in
+  summer, which is optimistic in summer. Say so in reports for wooded sites.
 - **Not modelled:** reflections (for example off warehouse walls), metal clutter such as
   containers and cranes unless the LIDAR captured it, and antenna patterns beyond the 38.901
   parametric pattern (no vendor pattern files yet).

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
 """Compare our checkpoint predictions with another tool's.  python compare.py checkpoints.csv"""
 import csv, sys, math, statistics as st
 

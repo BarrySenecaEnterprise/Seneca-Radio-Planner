@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
 """Picture of the 14 steps: side view of each scene, and the planner's signal along the middle line with the hand sums marked."""
 import numpy as np, ladder as Lr
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt

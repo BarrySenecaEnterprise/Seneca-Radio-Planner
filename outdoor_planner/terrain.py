@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
 """What lies on the straight path from an antenna to every pixel, from LIDAR.
 
 Inputs are co-registered, north-up rasters on one grid:

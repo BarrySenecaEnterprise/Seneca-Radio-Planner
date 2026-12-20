@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
 """Assemble the Claude Skill from this folder.
 
   python build_skill.py            -> ../dist/indoor-rf-planner/ and ../dist/indoor-rf-planner.zip
@@ -27,6 +29,9 @@ def build():
         dst = os.path.join(out, "scripts", rel)
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copy2(os.path.join(HERE, rel), dst)
+    lic = os.path.join(os.path.dirname(HERE), "LICENSE")       # AGPL: every copy carries the licence
+    if os.path.exists(lic):
+        shutil.copy2(lic, os.path.join(out, "LICENSE"))
     zpath = os.path.join(DIST, NAME + ".zip")
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for root, _, files in os.walk(out):

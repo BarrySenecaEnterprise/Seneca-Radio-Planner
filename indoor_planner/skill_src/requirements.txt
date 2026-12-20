@@ -3,5 +3,4 @@ numpy>=1.24
 matplotlib>=3.7
 shapely>=2.0          # optional: floor-area tracing (without it, give area_polygon)
 pdfplumber>=0.10      # PDF reader, MIT licence
-PyMuPDF>=1.23         # optional, faster PDF reader. AGPL: fine for internal use, needs an
-                      # Artifex commercial licence if offered to others as a hosted service
+PyMuPDF>=1.23         # optional, faster PDF reader (AGPL, like this planner)

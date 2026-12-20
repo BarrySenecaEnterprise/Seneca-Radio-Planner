@@ -1,6 +1,7 @@
 ---
 name: outdoor-rf-planner
 description: Predicts outdoor and outdoor-to-indoor coverage for private 5G (NR) and LTE masts from LIDAR height data, with terrain, buildings and trees. It can download Environment Agency 1 m LIDAR for a postcode or grid reference in England, traces what blocks each path, applies 3GPP TR 38.901 path loss with ITU-R P.526 diffraction, and produces RSRP, SINR and uplink maps as PNGs and styled GeoTIFFs for QGIS, path profiles, coverage statistics and a draft report. Use it when someone wants outdoor radio or mast coverage, a private 5G or LTE site plan, a terrain or clutter path check, an antenna height or power comparison, or a coverage map around a postcode. Not for Wi-Fi or for coverage inside a floor plan; use indoor-rf-planner for those.
+license: AGPL-3.0-or-later. Complete terms in LICENSE
 ---
 
 # Outdoor RF planner

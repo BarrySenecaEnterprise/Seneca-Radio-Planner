@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
 """Environment Agency 1 m LIDAR for a site in England, and building outlines derived from it.
 
 Downloads three National LIDAR composites (Open Government Licence v3) through the public WCS:
