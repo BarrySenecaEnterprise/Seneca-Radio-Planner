@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Extract walls from a vector PDF floor plan (CAD export).
 
 Every stroked line/rectangle on the page is grouped by drawing style

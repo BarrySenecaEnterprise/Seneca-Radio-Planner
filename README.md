@@ -1,6 +1,6 @@
 # Seneca Radio Planner
 
-Open-source radio coverage planning for **private 5G (NR), LTE and Wi-Fi**, from Seneca.
+Open-source radio coverage planning for **private 5G (NR), LTE and Wi-Fi**, from [Seneca Enterprise Ltd](https://www.senecaenterprise.com).
 
 - **Outdoor:** private 5G and LTE masts over real terrain, buildings and trees, from LIDAR height data.
   In England it downloads Environment Agency 1 m LIDAR for a postcode by itself. Maps open in QGIS ready-styled.
@@ -83,11 +83,15 @@ Bug reports, test cases and corrections to the method are welcome as issues or p
 ## Surveys and designs
 
 The planners give a cautious first estimate. For a measured survey, a calibrated design, or help planning a
-private 5G or Wi-Fi network, contact Seneca: **[contact details to add]**.
+private 5G or Wi-Fi network, contact **Seneca Enterprise Ltd**:
+
+- Barry J Weaver
+- Website: [www.senecaenterprise.com](https://www.senecaenterprise.com)
+- LinkedIn: **[profile link to add]**
 
 ## Licence
 
-Copyright (C) 2026 Seneca.
+Copyright (C) 2026 Seneca Enterprise Ltd.
 
 Free software under the **GNU Affero General Public License v3.0 or later** ([LICENSE](LICENSE)). You may use,
 change and share it. If you share a changed version, or offer it to others over a network (for example as a

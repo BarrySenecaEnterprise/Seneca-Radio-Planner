@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Multi-wall indoor propagation engine (single floor).
 
 Path loss from each radio to every grid point:

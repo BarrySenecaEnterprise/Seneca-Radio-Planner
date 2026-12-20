@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Wall materials and their RF loss.
 
 Physics: ITU-R P.2040 (Table 3) gives each building material's electrical

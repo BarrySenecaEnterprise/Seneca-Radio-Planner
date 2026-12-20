@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Indoor RF planner: command line.
 
   python planner.py doctor                              check libraries / PDF backend

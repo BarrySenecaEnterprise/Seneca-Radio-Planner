@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Synthetic industrial estate for tests and the example: 2 m DTM/DSM GeoTIFFs in
 EPSG:27700, building footprints, a site boundary and an n77 project.
 

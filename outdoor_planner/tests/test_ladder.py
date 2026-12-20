@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Ten made-up LIDAR scenes, each adding one thing, run through the outdoor planner exactly like a real
 project (GeoTIFF height maps + house outline file + project file), and checked against hand sums.
 

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Draw a CAD-style test office floor plan as a vector PDF (A3, 1:100).
 
 36 x 22 m office: cavity external walls with south windows, plasterboard

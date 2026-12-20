@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Assemble the Claude Skill from this folder.
 
   python build_skill.py            -> ../dist/indoor-rf-planner/ and ../dist/indoor-rf-planner.zip

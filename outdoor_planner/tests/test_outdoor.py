@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Copyright (C) 2026 Seneca. Part of Seneca Radio Planner; see LICENSE.
+# Copyright (C) 2026 Seneca Enterprise Ltd. Part of Seneca Radio Planner; see LICENSE.
 """Checks of the outdoor planner against hand calculations, independent code and
 known-bad inputs.  Run: python tests/test_outdoor.py"""
 import json, math, os, shutil, sys, tempfile, xml.etree.ElementTree as ET
